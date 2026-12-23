@@ -56,7 +56,7 @@ latest_posts:
   }
 </style>
 
-Hello! I am a CS PhD student at NYU, advised by [Prof. Greg Durrett](https://gregdurrett.github.io). I am interested in AI safety and addressing the infinite problems that AI both is causing and will cause.
+Hello! I am a CS PhD student at NYU, advised by [Prof. Greg Durrett](https://gregdurrett.github.io). I work on ML and LLMs. I am interested in AI safety and addressing the infinite problems that AI both is causing and will cause.
 
 I have a BA in math and CS from the [absolutely gorgeous]({{ '/beautiful-uva/' | relative_url }}) University of Virginia, where I also co-founded and led [ML@UVA](https://www.mlatuva.org). In the past, I have worked on interpretability of transformers, latent reasoning, and physics ML.
 
